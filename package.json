@@ -1,0 +1,24 @@
+{
+  "name": "ats",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "format": "biome format --write .",
+    "check": "biome check --write .",
+    "db:generate": "turbo run db:generate --filter=@ats/db",
+    "db:migrate": "turbo run db:migrate --filter=@ats/db",
+    "db:push": "turbo run db:push --filter=@ats/db",
+    "db:studio": "turbo run db:studio --filter=@ats/db"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.7",
+    "turbo": "^2.8.17"
+  }
+}
